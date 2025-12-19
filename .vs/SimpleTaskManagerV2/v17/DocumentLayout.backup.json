@@ -3,44 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\importanttask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\importanttask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\simpletaskmanagerv2\\importanttask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\importanttask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\alltask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\alltask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\taskmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\taskmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\todaystask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\todaystask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\simpletaskmanagerv2\\todaystask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\todaystask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\todaystask.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\todaystask.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\reedittask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\reedittask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\reedittask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\reedittask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\simpletaskmanagerv2\\alltask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
@@ -51,28 +15,68 @@
       "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\alltask.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\enterscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\enterscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\enterscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\enterscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\addtask.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\addtask.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\addtask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\addtask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\reedittask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\reedittask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\simpletaskmanagerv2\\reedittask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\reedittask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\simpletaskmanagerv2\\addtask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\addtask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\addtask.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\addtask.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\enterscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\enterscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\simpletaskmanagerv2\\enterscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\enterscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\importanttask.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\importanttask.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\taskmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\taskmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\simpletaskmanagerv2\\importanttask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\importanttask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\simpletaskmanagerv2\\todaystask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\todaystask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\enterscreen.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\enterscreen.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\importanttask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\importanttask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\todaystask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\todaystask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|c:\\users\\trist\\source\\repos\\simpletaskmanagerv2\\simpletaskmanagerv2\\todaystask.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB4A83E9-31DA-401B-A4A7-B70F95354D7A}|SimpleTaskManagerV2\\SimpleTaskManagerV2.csproj|solutionrelative:simpletaskmanagerv2\\todaystask.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -82,11 +86,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 283,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 1,
               "Title": "AllTask.cs [Design]",
               "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AllTask.cs",
               "RelativeDocumentMoniker": "SimpleTaskManagerV2\\AllTask.cs",
@@ -99,13 +103,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "AllTask.cs",
               "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AllTask.cs",
               "RelativeDocumentMoniker": "SimpleTaskManagerV2\\AllTask.cs",
               "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AllTask.cs",
               "RelativeToolTip": "SimpleTaskManagerV2\\AllTask.cs",
-              "ViewState": "AgIAAFMAAAAAAAAAAAAowG4AAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAlwBsAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-14T01:37:20.173Z",
               "IsPinned": true,
@@ -113,17 +117,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 12,
               "Title": "TaskManager.cs",
               "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\TaskManager.cs",
               "RelativeDocumentMoniker": "SimpleTaskManagerV2\\TaskManager.cs",
               "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\TaskManager.cs",
               "RelativeToolTip": "SimpleTaskManagerV2\\TaskManager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwCYAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-18T10:14:40.291Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Bookmark",
@@ -131,7 +134,173 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddTask.cs",
+              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AddTask.cs",
+              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\AddTask.cs",
+              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AddTask.cs",
+              "RelativeToolTip": "SimpleTaskManagerV2\\AddTask.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAgwLoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:16:14.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 4,
+              "Title": "ReeditTask.cs",
+              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ReeditTask.cs",
+              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\ReeditTask.cs",
+              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ReeditTask.cs",
+              "RelativeToolTip": "SimpleTaskManagerV2\\ReeditTask.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAjwLcAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:34:46.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AllTask.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AllTask.Designer.cs",
+              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\AllTask.Designer.cs",
+              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AllTask.Designer.cs",
+              "RelativeToolTip": "SimpleTaskManagerV2\\AllTask.Designer.cs",
+              "ViewState": "AgIAAJwCAAAAAAAAAAAlwKsCAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:53:25.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReeditTask.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ReeditTask.cs",
+              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\ReeditTask.cs",
+              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ReeditTask.cs [Design]",
+              "RelativeToolTip": "SimpleTaskManagerV2\\ReeditTask.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:34:43.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddTask.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AddTask.cs",
+              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\AddTask.cs",
+              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AddTask.cs [Design]",
+              "RelativeToolTip": "SimpleTaskManagerV2\\AddTask.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:16:11.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddTask.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AddTask.Designer.cs",
+              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\AddTask.Designer.cs",
+              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AddTask.Designer.cs",
+              "RelativeToolTip": "SimpleTaskManagerV2\\AddTask.Designer.cs",
+              "ViewState": "AgIAAJAAAAAA6wv3dFUwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:16:05.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ImportantTask.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ImportantTask.cs",
+              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\ImportantTask.cs",
+              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ImportantTask.cs [Design]",
+              "RelativeToolTip": "SimpleTaskManagerV2\\ImportantTask.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T02:25:31.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\Task.cs",
+              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\Task.cs",
+              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\Task.cs",
+              "RelativeToolTip": "SimpleTaskManagerV2\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T10:15:12.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ImportantTask.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ImportantTask.Designer.cs",
+              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\ImportantTask.Designer.cs",
+              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ImportantTask.Designer.cs",
+              "RelativeToolTip": "SimpleTaskManagerV2\\ImportantTask.Designer.cs",
+              "ViewState": "AgIAAGgBAAAAAAAAAAAiwHsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T02:58:40.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EnterScreen.cs",
+              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\EnterScreen.cs",
+              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\EnterScreen.cs",
+              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\EnterScreen.cs",
+              "RelativeToolTip": "SimpleTaskManagerV2\\EnterScreen.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwCEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:27:09.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EnterScreen.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\EnterScreen.cs",
+              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\EnterScreen.cs",
+              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\EnterScreen.cs [Design]",
+              "RelativeToolTip": "SimpleTaskManagerV2\\EnterScreen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:27:08.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TodaysTask.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\TodaysTask.cs",
+              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\TodaysTask.cs",
+              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\TodaysTask.cs [Design]",
+              "RelativeToolTip": "SimpleTaskManagerV2\\TodaysTask.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:10:21.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EnterScreen.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\EnterScreen.Designer.cs",
+              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\EnterScreen.Designer.cs",
+              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\EnterScreen.Designer.cs",
+              "RelativeToolTip": "SimpleTaskManagerV2\\EnterScreen.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T13:26:05.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ImportantTask.cs",
+              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ImportantTask.cs",
+              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\ImportantTask.cs",
+              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ImportantTask.cs",
+              "RelativeToolTip": "SimpleTaskManagerV2\\ImportantTask.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAlwG8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T02:27:51.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "TodaysTask.cs",
               "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\TodaysTask.cs",
               "RelativeDocumentMoniker": "SimpleTaskManagerV2\\TodaysTask.cs",
@@ -139,49 +308,11 @@
               "RelativeToolTip": "SimpleTaskManagerV2\\TodaysTask.cs",
               "ViewState": "AgIAAEUAAAAAAAAAAAAiwGUAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T09:12:34.825Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-18T09:12:34.825Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ImportantTask.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ImportantTask.cs",
-              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\ImportantTask.cs",
-              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ImportantTask.cs [Design]",
-              "RelativeToolTip": "SimpleTaskManagerV2\\ImportantTask.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T02:25:31.049Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ImportantTask.cs",
-              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ImportantTask.cs",
-              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\ImportantTask.cs",
-              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ImportantTask.cs",
-              "RelativeToolTip": "SimpleTaskManagerV2\\ImportantTask.cs",
-              "ViewState": "AgIAAFUAAAAAAAAAAAArwG8AAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T02:27:51.135Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "TodaysTask.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\TodaysTask.cs",
-              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\TodaysTask.cs",
-              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\TodaysTask.cs [Design]",
-              "RelativeToolTip": "SimpleTaskManagerV2\\TodaysTask.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T09:10:21.513Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 18,
               "Title": "TodaysTask.Designer.cs",
               "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\TodaysTask.Designer.cs",
               "RelativeDocumentMoniker": "SimpleTaskManagerV2\\TodaysTask.Designer.cs",
@@ -189,135 +320,7 @@
               "RelativeToolTip": "SimpleTaskManagerV2\\TodaysTask.Designer.cs",
               "ViewState": "AgIAADwBAAAAAAAAAIAwwHcBAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T10:05:48.21Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Task.cs",
-              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\Task.cs",
-              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\Task.cs",
-              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\Task.cs",
-              "RelativeToolTip": "SimpleTaskManagerV2\\Task.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T10:15:12.96Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ReeditTask.cs",
-              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ReeditTask.cs",
-              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\ReeditTask.cs",
-              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ReeditTask.cs",
-              "RelativeToolTip": "SimpleTaskManagerV2\\ReeditTask.cs",
-              "ViewState": "AgIAAKQAAAAAAAAAAAAAwL4AAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T11:34:46.53Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ReeditTask.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ReeditTask.cs",
-              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\ReeditTask.cs",
-              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ReeditTask.cs [Design]",
-              "RelativeToolTip": "SimpleTaskManagerV2\\ReeditTask.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T11:34:43.442Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "AllTask.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AllTask.Designer.cs",
-              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\AllTask.Designer.cs",
-              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AllTask.Designer.cs",
-              "RelativeToolTip": "SimpleTaskManagerV2\\AllTask.Designer.cs",
-              "ViewState": "AgIAAJYCAAAAAAAAAADwv6cCAAA/AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T09:53:25.926Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "EnterScreen.cs",
-              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\EnterScreen.cs",
-              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\EnterScreen.cs",
-              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\EnterScreen.cs",
-              "RelativeToolTip": "SimpleTaskManagerV2\\EnterScreen.cs",
-              "ViewState": "AgIAAFgAAAAAAAAAAAAtwFwAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T11:27:09.856Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "EnterScreen.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\EnterScreen.cs",
-              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\EnterScreen.cs",
-              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\EnterScreen.cs [Design]",
-              "RelativeToolTip": "SimpleTaskManagerV2\\EnterScreen.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T11:27:08.449Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "AddTask.cs",
-              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AddTask.cs",
-              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\AddTask.cs",
-              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AddTask.cs",
-              "RelativeToolTip": "SimpleTaskManagerV2\\AddTask.cs",
-              "ViewState": "AgIAAK0AAAAAAAAAAIA0wMMAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T11:16:14.548Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "AddTask.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AddTask.cs",
-              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\AddTask.cs",
-              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AddTask.cs [Design]",
-              "RelativeToolTip": "SimpleTaskManagerV2\\AddTask.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T11:16:11.176Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "AddTask.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AddTask.Designer.cs",
-              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\AddTask.Designer.cs",
-              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\AddTask.Designer.cs",
-              "RelativeToolTip": "SimpleTaskManagerV2\\AddTask.Designer.cs",
-              "ViewState": "AgIAAK4AAAAA6wv3dFUwwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T11:16:05.047Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "ImportantTask.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ImportantTask.Designer.cs",
-              "RelativeDocumentMoniker": "SimpleTaskManagerV2\\ImportantTask.Designer.cs",
-              "ToolTip": "C:\\Users\\trist\\source\\repos\\SimpleTaskManagerV2\\SimpleTaskManagerV2\\ImportantTask.Designer.cs",
-              "RelativeToolTip": "SimpleTaskManagerV2\\ImportantTask.Designer.cs",
-              "ViewState": "AgIAAFUBAAAAAAAAAAAtwHcBAAA/AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-18T02:58:40.805Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-18T10:05:48.21Z"
             }
           ]
         },

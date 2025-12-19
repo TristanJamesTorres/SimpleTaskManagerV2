@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SimpleTaskManagerV2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0bea4e252647934305d4c5b3cca17dadf98a441d")]
 [assembly: System.Reflection.AssemblyProductAttribute("SimpleTaskManagerV2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SimpleTaskManagerV2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

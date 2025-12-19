@@ -20,3 +20,4 @@ C:\Users\trist\source\repos\SimpleTaskManagerV2\SimpleTaskManagerV2\obj\Debug\ne
 C:\Users\trist\source\repos\SimpleTaskManagerV2\SimpleTaskManagerV2\obj\Debug\net8.0-windows\SimpleTaskManagerV2.ReeditTaskScreen.resources
 C:\Users\trist\source\repos\SimpleTaskManagerV2\SimpleTaskManagerV2\obj\Debug\net8.0-windows\SimpleTaskManagerV2.ImportantTaskScreen.resources
 C:\Users\trist\source\repos\SimpleTaskManagerV2\SimpleTaskManagerV2\obj\Debug\net8.0-windows\SimpleTaskManagerV2.TodaysTaskScreen.resources
+C:\Users\trist\source\repos\SimpleTaskManagerV2\SimpleTaskManagerV2\obj\Debug\net8.0-windows\SimpleTaskManagerV2.sourcelink.json

@@ -184,7 +184,15 @@ namespace SimpleTaskManagerV2
         }
         private void AddTaskButton_Click(object sender, EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(SubjectTextbox.Text)) return;
+            // Check if either the Subject or Description is empty
+            if (string.IsNullOrWhiteSpace(SubjectTextbox.Text) || string.IsNullOrWhiteSpace(DescriptionTextbox.Text))
+            {
+                MessageBox.Show("Please enter both a Subject and a Description before adding the task.",
+                                "Missing Information.",
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Warning);
+                return;
+            }
 
             Task newTask = new Task
             {
@@ -194,7 +202,6 @@ namespace SimpleTaskManagerV2
             };
 
             newTask.ApplyAutomaticLogic();
-
             TaskManager.Instance.AddTask(newTask);
 
             this.DialogResult = DialogResult.OK;

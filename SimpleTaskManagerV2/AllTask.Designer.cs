@@ -370,6 +370,7 @@
             // StatusCombobox
             // 
             StatusCombobox.Font = new Font("Segoe UI", 8.142858F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            StatusCombobox.ForeColor = Color.FromArgb(174, 111, 190);
             StatusCombobox.FormattingEnabled = true;
             StatusCombobox.Location = new Point(613, 61);
             StatusCombobox.Name = "StatusCombobox";
@@ -402,6 +403,7 @@
             // PriorityCombobox
             // 
             PriorityCombobox.Font = new Font("Segoe UI", 8.142858F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            PriorityCombobox.ForeColor = Color.FromArgb(174, 111, 190);
             PriorityCombobox.FormattingEnabled = true;
             PriorityCombobox.Location = new Point(85, 61);
             PriorityCombobox.Name = "PriorityCombobox";
@@ -412,6 +414,7 @@
             // DeadlineCombobox
             // 
             DeadlineCombobox.Font = new Font("Segoe UI", 8.142858F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            DeadlineCombobox.ForeColor = Color.FromArgb(174, 111, 190);
             DeadlineCombobox.FormattingEnabled = true;
             DeadlineCombobox.Location = new Point(356, 61);
             DeadlineCombobox.Name = "DeadlineCombobox";
@@ -672,11 +675,12 @@
             SimpleTaskManager.ForeColor = Color.White;
             SimpleTaskManager.Image = (Image)resources.GetObject("SimpleTaskManager.Image");
             SimpleTaskManager.ImageAlign = ContentAlignment.MiddleLeft;
-            SimpleTaskManager.Padding = new Padding(10, 0, 10, 0);
             SimpleTaskManager.Location = new Point(20, 32);
             SimpleTaskManager.Name = "SimpleTaskManager";
-            SimpleTaskManager.Text = "      Simple Task Manager";
+            SimpleTaskManager.Padding = new Padding(10, 0, 10, 0);
+            SimpleTaskManager.Size = new Size(365, 38);
             SimpleTaskManager.TabIndex = 0;
+            SimpleTaskManager.Text = "      Simple Task Manager";
             SimpleTaskManager.Click += SimpleTaskManager_Click;
             // 
             // button4

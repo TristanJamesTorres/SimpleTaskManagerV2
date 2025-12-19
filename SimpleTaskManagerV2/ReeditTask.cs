@@ -181,7 +181,15 @@ namespace SimpleTaskManagerV2
         }
         private void ReeditTaskButton_Click(object sender, EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(SubjectTextbox.Text)) return;
+            // Check if either the Subject or Description is empty
+            if (string.IsNullOrWhiteSpace(SubjectTextbox.Text) || string.IsNullOrWhiteSpace(DescriptionTextbox.Text))
+            {
+                MessageBox.Show("The Subject and Description cannot be empty.",
+                                "Missing Information.",
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Warning);
+                return;
+            }
 
             _taskToEdit.Subject = SubjectTextbox.Text.Trim();
             _taskToEdit.Deadline = DeadlinePicker.Value;

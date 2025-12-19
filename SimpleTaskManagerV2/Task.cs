@@ -58,5 +58,11 @@ namespace SimpleTaskManagerV2
             else if (daysRemaining >= 3) TaskPriority = Priority.Medium;
             else TaskPriority = Priority.High;
         }
+        public int CompareTo(Task other)
+        {
+            if (other == null) return 1;
+            // Natural ordering based on Deadline
+            return this.Deadline.CompareTo(other.Deadline);
+        }
     }
 }
